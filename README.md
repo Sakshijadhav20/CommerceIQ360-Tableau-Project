@@ -170,7 +170,7 @@ The `.twbx` is a packaged Tableau workbook with its data extract and required CS
 ```text
 CommerceIQ-360-Tableau-Analytics/
 ├── README.md
-├── RetailIQ_360_Professor_Submission.twbx
+├── Sakshi_Jadhav_Retail_Dashboard_Packaged_Workbook.twbx
 ```
 
 ## Dashboard previews
