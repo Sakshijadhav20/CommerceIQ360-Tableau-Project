@@ -1,5 +1,5 @@
 # CommerceIQ 360 – E-commerce Business Intelligence & Predictive Analytics
-(Overview Page.png)
+![Executive Overview](Overview%20Page.png)
 
 **An interactive Tableau portfolio project | Developed by Sakshi Jadhav**
 
